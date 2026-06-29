@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Generador QR · Piso Trece</title>
+<meta name="description" content="Crea tu código QR al instante, sin registros y sin marca de agua.">
+<meta name="theme-color" content="#0f172a">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">
+      <img src="images/logo.svg" alt="Piso Trece">
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="portafolio.html">Portafolio</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="generador-qr.html" class="active">QR</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <a href="https://wa.me/525613357474?text=Hola%20Piso%20Trece" target="_blank" rel="noopener" class="nav-cta">💬 WhatsApp</a>
+    <button class="nav-toggle" id="navToggle">☰</button>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Inicio</a><span class="sep">/</span><span>Generador QR</span></div>
+    <h1>Generador de <span class='grad'>QR</span> gratuito</h1>
+    <p>Crea tu código QR al instante, sin registros y sin marca de agua.</p>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Herramienta gratuita</span>
+      <h2 class="section-title">Generador de código QR<br><span class="grad">gratuito</span></h2>
+      <p class="section-lead">Ingresa el texto o URL que deseas, selecciona el tamaño y genera tu QR al instante.</p>
+    </div>
+
+    <form id="qrForm" class="qr-tool">
+      <h2>✨ Crea tu QR</h2>
+      <p>Sin registros. Sin límites. Sin marca de agua.</p>
+
+      <div class="form-field" style="text-align: left;">
+        <label for="qrText">Texto o URL</label>
+        <input type="text" id="qrText" placeholder="https://tu-sitio.com o cualquier texto" required style="text-align: center; font-size: 1rem;">
+      </div>
+
+      <p style="font-size: 0.92rem; font-weight: 700; color: var(--text-2); margin: 1.5rem 0 0.5rem;">Tamaño del QR</p>
+      <div class="qr-sizes">
+        <button type="button" class="qr-size" data-size="100">100 px</button>
+        <button type="button" class="qr-size" data-size="200">200 px</button>
+        <button type="button" class="qr-size active" data-size="300">300 px</button>
+        <button type="button" class="qr-size" data-size="400">400 px</button>
+        <button type="button" class="qr-size" data-size="500">500 px</button>
+      </div>
+
+      <button type="submit" class="btn btn-primary" style="margin-top: 1.5rem; font-size: 1.05rem;">⚡ Generar QR</button>
+
+      <div class="qr-output" id="qrOutput">
+        <p style="color: var(--text-3); font-size: 0.92rem;">Tu QR aparecerá aquí ✨</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container">
+    <h2>¿Listo para más herramientas<br>y <span class="grad">estrategia digital</span>?</h2>
+    <p>Piso Trece puede ayudarte a llevar tu marca al siguiente nivel.</p>
+    <a href="contacto.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 1.2rem 2.2rem;">🚀 Empieza tu proyecto</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand-text">
+        <strong>PISO TRECE</strong>
+        <p>Le damos vida a tus ideas con estrategias, creatividad y talento.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Sitio</h5>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="portafolio.html">Portafolio</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Productos</h5>
+        <ul>
+          <li><a href="arrendamiento.html">Arrendamiento Web</a></li>
+          <li><a href="generador-qr.html">Generador QR</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contacto</h5>
+        <ul>
+          <li><a href="tel:+525****1162">Tel: 5651 2166</a></li>
+          <li><a href="mailto:contacto@pisotrece.mx">contacto@pisotrece.mx</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Piso Trece®</p>
+      <p>Construido con ♥ por <a href="https://github.com/aguitech">AGUITECH</a></p>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop">↑</button>
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>

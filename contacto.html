@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto · Piso Trece</title>
+<meta name="description" content="Conoce al equipo detrás de cada proyecto.">
+<meta name="theme-color" content="#0f172a">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">
+      <img src="images/logo.svg" alt="Piso Trece">
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="portafolio.html">Portafolio</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="generador-qr.html">QR</a></li>
+      <li><a href="contacto.html" class="active">Contacto</a></li>
+    </ul>
+    <a href="https://wa.me/525613357474?text=Hola%20Piso%20Trece" target="_blank" rel="noopener" class="nav-cta">💬 WhatsApp</a>
+    <button class="nav-toggle" id="navToggle">☰</button>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Inicio</a><span class="sep">/</span><span>Contacto</span></div>
+    <h1><span class='grad'>Hablemos</span></h1>
+    <p>Conoce al equipo detrás de cada proyecto.</p>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Conversemos</span>
+      <h2 class="section-title">Estamos listos para<br><span class="grad">llevarte al Piso 13</span></h2>
+      <p class="section-lead">Cuéntanos tu proyecto. Nuestro equipo te contactará para diseñar la estrategia perfecta.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3 style="font-size: 1.3rem; font-weight: 900; color: var(--ink); margin-bottom: 0.5rem;">Directorio</h3>
+        <p style="color: var(--text-2); font-size: 0.92rem; margin-bottom: 0.5rem;">Conoce al equipo detrás de cada proyecto.</p>
+
+        <div class="contact-person">
+          <div class="contact-person-avatar">JC</div>
+          <div>
+            <h4>Lic. Juan Carlos Amor</h4>
+            <div class="contact-person-role">Director de Ventas</div>
+            <p>📞 <a href="tel:+525853747113">55 8537 4713</a><br>✉️ <a href="mailto:juancarlosamor@skbtarento.com">juancarlosamor@skbtarento.com</a></p>
+          </div>
+        </div>
+
+        <div class="contact-person">
+          <div class="contact-person-avatar">MG</div>
+          <div>
+            <h4>Lic. Manolo García</h4>
+            <div class="contact-person-role">Director Administrativo</div>
+            <p>📞 <a href="tel:+52513562494">55 1356 2494</a><br>✉️ <a href="mailto:manolo@skbtarento.com">manolo@skbtarento.com</a></p>
+          </div>
+        </div>
+
+        <div class="contact-person">
+          <div class="contact-person-avatar">LA</div>
+          <div>
+            <h4>D.G. Luis Amor</h4>
+            <div class="contact-person-role">Director de Diseño</div>
+            <p>📞 <a href="tel:+52543877617">55 5438 7761</a><br>✉️ <a href="mailto:luisamor@skbtarento.com">luisamor@skbtarento.com</a></p>
+          </div>
+        </div>
+
+        <div class="contact-person">
+          <div class="contact-person-avatar">JG</div>
+          <div>
+            <h4>Lic. José Alberto García</h4>
+            <div class="contact-person-role">Director de Finanzas</div>
+            <p>📞 <a href="tel:+52527190024">55 2719 0024</a><br>✉️ <a href="mailto:josealberto@skbtarento.com">josealberto@skbtarento.com</a></p>
+          </div>
+        </div>
+
+        <p style="text-align: center; margin-top: 1rem;">
+          <a href="https://wa.me/525613357474?text=Hola%20Piso%20Trece" target="_blank" rel="noopener" class="btn btn-wa">💬 WhatsApp Directo</a>
+        </p>
+      </div>
+
+      <form class="contact-form reveal" onsubmit="return submitContact(event)">
+        <h3>Envíanos tu proyecto</h3>
+        <p>Te respondemos en menos de 24 horas hábiles.</p>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="name">Nombre *</label>
+            <input type="text" id="name" required placeholder="Tu nombre">
+          </div>
+          <div class="form-field">
+            <label for="phone">Teléfono</label>
+            <input type="tel" id="phone" placeholder="+52 55 0000 0000">
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="email">Email *</label>
+          <input type="email" id="email" required placeholder="tu@empresa.com">
+        </div>
+        <div class="form-field">
+          <label for="service">Servicio de interés</label>
+          <select id="service">
+            <option>Marketing Digital</option>
+            <option>Diseño Web</option>
+            <option>E-commerce</option>
+            <option>Apps Móviles</option>
+            <option>Social Media</option>
+            <option>Brand Design</option>
+            <option>Producción Digital</option>
+            <option>Content Creation</option>
+            <option>PR & RRPP</option>
+            <option>Marketing Funnel</option>
+            <option>Web 3</option>
+            <option>Arrendamiento Web</option>
+            <option>Happy Client</option>
+            <option>Otro / No estoy seguro</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="message">Cuéntanos sobre tu proyecto</label>
+          <textarea id="message" rows="5" placeholder="Objetivo, alcance, presupuesto, fechas..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+          Enviar propuesta →
+        </button>
+        <p style="text-align: center; font-size: 0.85rem; color: var(--text-3); margin-top: 1rem;">🔒 Tu información es confidencial.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand-text">
+        <strong>PISO TRECE</strong>
+        <p>Le damos vida a tus ideas con estrategias, creatividad y talento.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Sitio</h5>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="portafolio.html">Portafolio</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Productos</h5>
+        <ul>
+          <li><a href="arrendamiento.html">Arrendamiento Web</a></li>
+          <li><a href="generador-qr.html">Generador QR</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contacto</h5>
+        <ul>
+          <li><a href="tel:+525****1162">Tel: 5651 2166</a></li>
+          <li><a href="mailto:contacto@pisotrece.mx">contacto@pisotrece.mx</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Piso Trece®</p>
+      <p>Construido con ♥ por <a href="https://github.com/aguitech">AGUITECH</a></p>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop">↑</button>
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
